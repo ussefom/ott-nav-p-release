@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "packageName": "studio.scillarium.ottnavigator",
+  "versionName": "1.7.6.1",
+  "versionCode": 26110708,
+  "apkUrl": "https://github.com/ussefom/ott-nav-p-release/releases/download/v1.7.6.1-patched.1/latest-patched.apk",
+  "apkSha256": "e5efe5a4027ca068ac207889b990e44ab010b03137310aac1647ca6796935293",
+  "apkSize": 25859777,
+  "signerSha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
+  "publishedAt": "2026-12-18T18:19:35Z"
+}
