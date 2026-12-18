@@ -6,6 +6,10 @@ conservan fuera de este repositorio.
 
 URL estable: `https://raw.githubusercontent.com/ussefom/ott-nav-p-release/main/stable.json`
 
+La identidad nueva `io.github.ussefom.ottnavpatched` tendrá su propio feed en
+`stable-fork.json` una vez que su primera APK pase las pruebas y se publique una
+Release con un tag `v<version>-fork.<n>`. El feed anterior no se sustituye.
+
 ## Publicar una versión siguiente
 
 1. Construir y probar el APK en el repositorio privado. Firmarlo con el mismo
