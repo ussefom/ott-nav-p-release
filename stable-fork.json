@@ -2,11 +2,11 @@
   "schema": 1,
   "channel": "stable",
   "packageName": "io.github.ussefom.ottnavpatched",
-  "versionName": "1.7.6.1-p2",
-  "versionCode": 26110710,
-  "apkUrl": "https://github.com/ussefom/ott-nav-p-release/releases/download/v1.7.6.1-fork.2/latest-patched.apk",
-  "apkSha256": "e531dd4e2bbef835c8f99123b6969827cc05fa7d44a5aa718e1172f3b41b4b2e",
-  "apkSize": 26576635,
+  "versionName": "1.7.6.1-p4",
+  "versionCode": 26110712,
+  "apkUrl": "https://github.com/ussefom/ott-nav-p-release/releases/download/v1.7.6.1-fork.4/latest-patched.apk",
+  "apkSha256": "a37f34bcbcefed8571366eb8e5acc705b85771afcf096b6bafdde776df2d4e27",
+  "apkSize": 26580731,
   "signerSha256": "a40da80a59d170caa950cf15c18c454d47a39b26989d8b640ecd745ba71bf5dc",
-  "publishedAt": "2026-12-18T18:56:55Z"
+  "publishedAt": "2026-12-19T13:40:27Z"
 }
