@@ -6,9 +6,13 @@ conservan fuera de este repositorio.
 
 URL estable: `https://raw.githubusercontent.com/ussefom/ott-nav-p-release/main/stable.json`
 
-La identidad nueva `io.github.ussefom.ottnavpatched` tendrá su propio feed en
-`stable-fork.json` una vez que su primera APK pase las pruebas y se publique una
-Release con un tag `v<version>-fork.<n>`. El feed anterior no se sustituye.
+El canal `stable-fork.json` sirve actualmente al paquete `ott.nav.p1771`
+(`1.7.7.1-p1` en adelante). El paquete histórico
+`io.github.ussefom.ottnavpatched` (fork p7) sigue disponible en sus Releases,
+pero no se actualiza a través de este feed: la instalación de la nueva identidad
+es manual. Una Release de prueba con `versionName` terminado en `-test` puede
+ser reemplazada por la release final aunque tenga un `versionCode` menor; para
+el resto de releases el `versionCode` debe avanzar.
 
 ## Publicar una versión siguiente
 

@@ -61,7 +61,12 @@ def main():
     if output.exists():
         previous = json.loads(output.read_text(encoding="utf-8"))
         old_code = int(previous["versionCode"])
-        if version_code < old_code or (version_code == old_code and digest != previous["apkSha256"]):
+        previous_is_test = str(previous.get("versionName", "")).lower().endswith("-test")
+        new_is_test = version_name.lower().endswith("-test")
+        if version_code < old_code:
+            if not previous_is_test or new_is_test:
+                raise SystemExit("Release does not advance the stable channel")
+        elif version_code == old_code and digest != previous["apkSha256"]:
             raise SystemExit("Release does not advance the stable channel")
 
     metadata = {
